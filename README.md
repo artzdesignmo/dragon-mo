@@ -34,7 +34,7 @@ Pure mathematical formula animation. No images, no sprites, no libraries — onl
 
 ## Tech
 
-Single `index.html`, vanilla JS + Canvas 2D, zero dependencies. Dela Gothic One display type, OpenX house style.
+Single `index.html`, vanilla JS + Canvas 2D, zero dependencies. Dela Gothic One display type, Mountain Grey Lab house style.
 
 ## Demo
 
