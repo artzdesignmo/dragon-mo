@@ -1,4 +1,4 @@
-# Dragon Mo 🐉
+# Dragon 🐉
 
 Pure mathematical formula animation. No images, no sprites, no libraries — only `sin` and `cos`.
 
